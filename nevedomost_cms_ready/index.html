@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>НеВедомость — главная</title>
+  <meta name="description" content="Главная страница НеВедомости" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alice&family=Manrope:wght@400;500;600;700;800&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <div class="page-shell">
+    <header class="paper-header">
+      <div class="date-row">
+        <span>№ 17 · вторник</span>
+        <span>25 августа 2026</span>
+        <span>издание для внимательных</span>
+      </div>
+
+      <div class="brand-row">
+        <a href="index.html" class="wordmark"><span>Не</span>Ведомость</a>
+        <p>Новости, которые ещё не всё рассказали</p>
+      </div>
+
+      <nav class="section-nav">
+        <button class="menu-btn" aria-label="Меню">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Главная</a>
+          <a href="category.html?section=chronicle">Хроника дня</a>
+          <a href="category.html?section=articles">Статьи</a>
+          <a href="category.html?section=media">Медиа</a>
+        </div>
+      </nav>
+
+      <div class="ticker">
+        <div class="ticker-track" id="ticker-track">
+          <span>Breaking news</span>
+          <span>Главная автоматически показывает самый свежий материал</span>
+          <span>Новые публикации попадают в свой раздел и в общую ленту</span>
+          <span>CMS-ready прототип</span>
+          <span>Breaking news</span>
+          <span>Главная автоматически показывает самый свежий материал</span>
+          <span>Новые публикации попадают в свой раздел и в общую ленту</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="front-grid">
+        <article class="lead-story" id="home-featured"></article>
+
+        <aside class="photo-column">
+          <figure class="photo-card" id="home-photo"></figure>
+          <div class="side-note">
+            <h3>Как будет с CMS</h3>
+            <p>Новый материал с самой свежей датой автоматически становится главным на главной и появляется в своём разделе.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="lower-grid">
+        <div class="main-column">
+          <section class="article-list latest-materials">
+            <h2>Последние материалы</h2>
+            <div id="latest-list"></div>
+          </section>
+
+          <section class="witness-box" id="home-quotes"></section>
+        </div>
+
+        <aside class="right-rail">
+          <div class="rail-card">
+            <p class="rail-kicker">Статьи</p>
+            <h3>Вещи уходят, легенды остаются</h3>
+            <p>Небольшое эссе о том, почему редакции нужна своя внутренняя мифология.</p>
+          </div>
+          <div class="rail-card tinted">
+            <p class="rail-kicker">Медиа</p>
+            <h3>Хроника одной батарейки</h3>
+            <p>Даты, версии и свидетельства собраны в единую ленту событий.</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script src="articles.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

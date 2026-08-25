@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Раздел — НеВедомость</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alice&family=Manrope:wght@400;500;600;700;800&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="category">
+  <div class="page-shell">
+    <header class="paper-header compact">
+      <div class="brand-row small-brand"><a href="index.html" class="wordmark"><span>Не</span>Ведомость</a><p id="section-label">раздел</p></div>
+      <nav class="section-nav"><button class="menu-btn" aria-label="Меню">☰</button><div class="nav-links"><a href="index.html">Главная</a><a href="category.html?section=chronicle">Хроника дня</a><a href="category.html?section=articles">Статьи</a><a href="category.html?section=media">Медиа</a></div></nav>
+    </header>
+    <main class="category-page">
+      <h1 id="category-title">Раздел</h1>
+      <p class="lead" id="category-description">Материалы выбранного раздела.</p>
+      <section class="category-list" id="category-list"></section>
+    </main>
+  </div>
+  <script src="articles.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
